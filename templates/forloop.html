@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ganadores Balón de Oro</title>
+</head>
+<body>
+    <h1>Futbolistas con más Balones de Oro</h1>
+    <p>Esta es un listado en orden descendente</p>
+    <ul>
+        {% for winner in winners %}
+            <li>{{ winner }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>maximos campeones de la uefa champions league</h2>
+    <ul>
+         {% for equipos in equipos %}
+            <li>{{equipos}}</li>
+        {%endfor%}
+    </ul>
+</body>
+</html>

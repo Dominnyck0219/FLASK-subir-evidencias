@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Condicional</title>
+</head>
+<body>
+<h1>condicional</h1>
+<h2>comparaciones basicas</h2>
+
+{% if equipo == "fc"%}
+<h3>jugadores del fc barcelona</h3>
+<ol>
+    <li>Ter stegen</li>
+    <li>Alejandro Balde</li>
+    <li>Pau Cubarsi</li>
+    <li>Jules Kounde</li>
+    <li>Gerard Martin</li>
+    <li>Frenkie De Jong</li>
+    <li>Pedri Gonzales</li>
+    <li>Dani Olmo</li>
+    <li>Rapinha</li>
+    <li>Lamine Yamal</li>
+    <li>Lewandowski</li>
+    
+</ol>
+
+{% elif equipo == "real"%}
+<h3>jugadores del real madrid</h3>
+<ol>
+   <li>Thibou Courtois</li>
+   <li>Daniel Carvajal</li>
+   <li>Eder Militao</li>
+   <li>Aurelien Tchuameni</li>
+   <li>Fran Garcia</li>
+   <li>Eduard Camavinga</li>
+   <li>Franco Mastantuono</li>
+   <li>Arda Guller</li>
+   <li>Rodrygo</li>
+   <li>Kyllian Mbappe</li>
+   <li>Vini. Jr</li>
+</ol>
+
+{%else%}
+
+<h3>Ese tal  "{{equipo}} es tan malo que no sale aca pa, dormite</h3>
+
+
+
+{% endif %}
+
+</body>
+</html>
